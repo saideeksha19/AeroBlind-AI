@@ -1,3 +1,4 @@
+
 import { AlertCircle, RotateCcw, SlidersHorizontal } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import {
@@ -102,8 +103,11 @@ export function AtmosphericIntelligence({
     setCovariates((prev) => ({ ...prev, [key]: val }));
   };
 
+  // Reset the selected preset and all sliders to the baseline scenario.
   const handleReset = () => {
-    setCovariates({ ...currentScenario.covariates });
+    const baseline = SYNTHETIC_SCENARIOS[0];
+    setScenarioId(baseline.id);
+    setCovariates({ ...baseline.covariates });
   };
 
   const demoOutput = useMemo(

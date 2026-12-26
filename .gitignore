@@ -5,7 +5,8 @@ venv/
 .env
 *.key
 *.pem
-data/
+/data/
+!web/src/data/
 input/
 outputs/
 
@@ -28,3 +29,4 @@ __pycache__/
 # Original research notebooks contain saved Kaggle outputs
 /AeroBlind_AI_Research.ipynb
 /notebooks/AeroBlind_AI_Research.ipynb
+notebooks/AeroBlind_AI_Public.before_polish.ipynb
