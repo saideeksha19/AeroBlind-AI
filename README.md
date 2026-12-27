@@ -33,6 +33,33 @@ The competition provides 3,218 training rows, 1,221 test rows and 4,439 anonymiz
 - Experiment 09: independent site-level holdout MCRMSE 0.86305. This is a separate holdout result and is not directly comparable to the five-fold OOF scores because target availability and held-out sites differ.
 - Experiment 10: trained final target-specific models and generated predictions for all 1,221 test rows.
 
+### Demo and project screenshots
+
+**Project demonstration:** [Watch AeroBlind-AI on YouTube](https://youtu.be/8DxIgDOU9_0?si=ElkWdmNrApxoRZvO)
+
+<details>
+<summary>View all 9 project screenshots</summary>
+
+<table>
+<tr>
+<td><img src="docs/screenshots/01-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 1"></td>
+<td><img src="docs/screenshots/02-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 2"></td>
+<td><img src="docs/screenshots/03-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 3"></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/04-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 4"></td>
+<td><img src="docs/screenshots/05-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 5"></td>
+<td><img src="docs/screenshots/06-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 6"></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/07-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 7"></td>
+<td><img src="docs/screenshots/08-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 8"></td>
+<td><img src="docs/screenshots/09-aeroblind-capture.png" width="260" alt="AeroBlind AI screenshot 9"></td>
+</tr>
+</table>
+
+</details>
+
 ### Final model configuration
 | Target | Model A | Features A | Model B | Features B | Weight A |
 |---|---|---|---|---|---:|
