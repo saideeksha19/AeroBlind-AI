@@ -37,8 +37,6 @@ The competition provides 3,218 training rows, 1,221 test rows and 4,439 anonymiz
 
 **Project demonstration:** [Watch AeroBlind-AI on YouTube](https://youtu.be/8DxIgDOU9_0?si=ElkWdmNrApxoRZvO)
 
-<details>
-<summary>View all 9 project screenshots</summary>
 
 <table>
 <tr>
@@ -58,7 +56,6 @@ The competition provides 3,218 training rows, 1,221 test rows and 4,439 anonymiz
 </tr>
 </table>
 
-</details>
 
 ### Final model configuration
 | Target | Model A | Features A | Model B | Features B | Weight A |
